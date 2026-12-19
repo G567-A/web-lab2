@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #222;
+  margin: 1.25rem;
+  line-height: 1.6;
+}
+
+.site-header {
+  max-width: 60rem;
+  margin-inline: auto;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #cfd8dc;
+  border-radius: 0.5rem;
+}
+
+h1 {
+  color: darkblue;
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+h2 {
+  color: #1a3c6e;
+  font-size: 1.4rem;
+  margin-top: 0;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+a {
+  color: #0b5394;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: darkred;
+}
+
+a:focus-visible {
+  outline: 2px solid darkblue;
+  outline-offset: 3px;
+}
+
+main {
+  width: 100%;
+  max-width: 60rem;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border: 1px solid #999;
+  border-radius: 0.5rem;
+}
+
+/* Дослідження каскаду та специфічності */
+p {
+  color: #222222;
+  font-size: 1rem;
+}
+
+.note {
+  color: darkgreen;
+}
+
+#example {
+  color: darkblue;
+}
+
+.media-block {
+  margin: 1rem 0 0;
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.375rem;
+  border: 1px solid #ccc;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+.site-footer {
+  max-width: 60rem;
+  margin: 1.5rem auto 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Адаптивність для планшетів і смартфонів */
+@media (max-width: 768px) {
+  body {
+    margin: 0.75rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+
+  .card,
+  .site-header {
+    padding: 1rem;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+}
+
+/* Стилі для друку */
+@media print {
+  body {
+    background: white;
+    color: black;
+    margin: 0;
+  }
+
+  nav {
+    display: none;
+  }
+
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+
+  .card,
+  .site-header {
+    border: 1px solid #000;
+  }
+}
