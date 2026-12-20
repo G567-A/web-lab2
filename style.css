@@ -167,3 +167,13 @@ figcaption {
     border: 1px solid #000;
   }
 }
+.light-theme {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.dark-theme {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+

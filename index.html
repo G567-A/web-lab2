@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Основи веб-розробки — Лабораторна робота №2</title>
+  <title>Основи веб-розробки — Лабораторна робота №3</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
 </head>
-<body>
+<body class="light-theme">
   <header class="site-header">
     <h1>Основи сучасної веброзробки</h1>
     <nav aria-label="Основна навігація">
@@ -14,6 +15,7 @@
         <li><a href="#intro">Про сторінку</a></li>
         <li><a href="#technologies">Технології</a></li>
         <li><a href="#resources">Корисні ресурси</a></li>
+        <li><a href="#interactive">Інтерактивність</a></li>
       </ul>
     </nav>
   </header>
@@ -53,9 +55,45 @@
         <li><a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Markup Validation Service</a></li>
       </ul>
     </section>
+
+    <section id="interactive" class="card">
+      <h2>Інтерактивні елементи</h2>
+
+      <button id="theme-toggle" type="button" aria-pressed="false">Змінити тему</button>
+
+      <div>
+        <label for="visitor-name">Ім'я</label>
+        <input id="visitor-name" type="text">
+        <p id="greeting" aria-live="polite"></p>
+      </div>
+
+      <form id="comment-form">
+        <label for="comment-author">Ім'я автора</label>
+        <input id="comment-author" name="author" required>
+        <label for="comment-text">Коментар</label>
+        <textarea id="comment-text" name="comment" required></textarea>
+        <button type="submit">Додати</button>
+      </form>
+      <ul id="comments"></ul>
+
+      <div>
+        <button id="load-html" type="button">Завантажити HTML</button>
+        <p id="html-status" role="status"></p>
+        <div id="html-content"></div>
+      </div>
+
+      <div>
+        <button id="load-json" type="button">Завантажити JSON</button>
+        <p id="json-status" role="status"></p>
+        <ul id="json-content"></ul>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <p>Навчальна вебсторінка. Виконано в межах лабораторної роботи №2.</p>
+    <p>Навчальна вебсторінка. Виконано в межах лабораторної роботи №3.</p>
   </footer>
-</body></html>
+
+  <script src="script.js"></script>
+</body>
+</html>
